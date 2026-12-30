@@ -13,7 +13,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "lint": "eslint .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test": "node --test"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",
